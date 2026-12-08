@@ -8,7 +8,7 @@ slug: fix-linux-boot-asus-expertbook-b1402cba
 ---
 If you want ot boot any linux distros that use newer kernel (maybe 6.12+, or non-lts kernel) and your uefi firmware version is 314+ you may occur this bug. after grub is loaded and you choose linux boot selection, either from existing installation or from live session, it only throw endless blackscreen without any logs, meaning you can't use shift or esc to see logs, and nomodeset didn't works too.
 
-The problem is, on firmware v314+, Intel [IBT]([https://en.wikipedia.org/wiki/Indirect_branch_tracking](https://en.wikipedia.org/wiki/Indirect_branch_tracking)) is interfering with linux boot capabilities making boot process failed very early, even failed to write a logs, i guess this bug isn't nicely documented so i personally didn't know what happening under-the-hood
+The problem is, on firmware v314+, Intel [IBT](https://en.wikipedia.org/wiki/Indirect_branch_tracking) is interfering with linux boot capabilities making boot process failed very early, even failed to write a logs, i guess this bug isn't nicely documented so i personally didn't know what happening under-the-hood
 
 We must disable Intel [IBT]([https://en.wikipedia.org/wiki/Indirect_branch_tracking](https://en.wikipedia.org/wiki/Indirect_branch_tracking)) for linux boot, here's how to do it:  
 
