@@ -10,7 +10,7 @@ If you want ot boot any linux distros that use newer kernel (maybe 6.12+, or non
 
 The problem is, on firmware v314+, Intel [IBT](https://en.wikipedia.org/wiki/Indirect_branch_tracking) is interfering with linux boot capabilities making boot process failed very early, even failed to write a logs, i guess this bug isn't nicely documented so i personally didn't know what happening under-the-hood
 
-We must disable Intel [IBT]([https://en.wikipedia.org/wiki/Indirect_branch_tracking](https://en.wikipedia.org/wiki/Indirect_branch_tracking)) for linux boot, here's how to do it:  
+We must disable Intel [IBT](https://en.wikipedia.org/wiki/Indirect_branch_tracking) for linux boot, here's how to do it:  
 
 **On Boot**
 
