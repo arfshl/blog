@@ -8,9 +8,9 @@ tags:
 slug: fix-vmware-service-ubuntu-2610
 ---
 VMware Workstation service can't start at boot because Ubuntu 26.10 is using systemd v261.3, and the legacy `/etc/init.d` scripts is deprecated since v260, and VMware Workstation still rely on it  
-  
+
 Solution:  
-  
+
 Put the following systemd unit file in /etc/systemd/system/vmware.service
 
 ```
@@ -39,3 +39,5 @@ sudo systemctl enable --now vmware
 ```
 
 Now try to reboot and now vmware service will started up too at boot
+
+[This article is Licensed under CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt)
