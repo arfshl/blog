@@ -17,3 +17,5 @@ mks.svgaThread.pollUS = "500"
 Then save your modification and reboot your VM
 
 Source: https://community.broadcom.com/vmware-cloud-foundation/discussion/linux-kde-host-kde-guest-keystroke-lag-delay
+
+[This article is Licensed under CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt)
