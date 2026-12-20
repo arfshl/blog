@@ -11,11 +11,11 @@ slug: prevent-to-be-gnomed
 ---
 Linux user, more specificallly Linux Mint user can be accidentally [r/gotgnomed](https://www.reddit.com/r/gotgnomed) - jokes for accidentally installing gnome desktop, usually when they want to [install ProtonVPN](https://protonvpn.com/support/linux-vpn-setup) because of the `gnome-shell-extension-appindicator` and `gnome-shell-extension-prefs` package on `How to enable the system tray icon (optional)` section of said instruction, meanwhile this is isn't required on any desktop environment other than GNOME itself. also Linux Mint 27 will have a feature to prevent this
 
-If you don't use Linux Mint, here's how you pin down `gnome` and `gdm` package so you didn't accidentally install it while keeping GNOME apps and utilites available to be installed
+If you don't use Linux Mint, here's how you pin down gnome desktop package so you didn't accidentally install it while keeping GNOME apps and utilites available to be installed
 
 ### Debian-based Systems
 1. Open Terminal
-2. Add `apt` preferences to pin down `gnome` and `gdm` with:
+2. Add `apt` preferences to pin down gnome desktop with:
 
 ```
 sudo nano /etc/apt/preferences.d/nognome.pref
@@ -35,7 +35,7 @@ Pin-Priority: -10
 sudo apt install --simulate gnome-shell-extension-appindicator gnome-shell-extension-prefs
 ```
 
-5. If you want to undo your setup just delete `apt` preferences that pin down `gnome` and `gdm`
+5. If you want to undo your setup just delete `apt` preferences that pin down gnome desktop
 
 ```
 sudo rm /etc/apt/preferences.d/nognome.pref
@@ -48,7 +48,7 @@ sudo rm /etc/apt/preferences.d/nognome.pref
 sudo nano /etc/dnf/dnf.conf
 ```
 
-2. Under the `[main]` section, add the following line to prevent gnome and gdm to be installed, and then save it:
+2. Under the `[main]` section, add the following line to prevent gnome desktop to be installed, and then save it:
 ```
 excludepkgs=gdm gdm-* gnome-shell gnome-shell-* gnome-session*
 ```
@@ -67,7 +67,7 @@ sudo sed -i '/^excludepkgs=gdm gdm-\* gnome-shell gnome-shell-\* gnome-session\*
 
 ### OpenSUSE
 
-1. Block gnome gnome-session and gdm with `zypper addlock`
+1. Block gnome desktop with `zypper addlock`
 
 ```
 sudo zypper addlock 'gdm' 'gdm-*' 'gnome-shell' 'gnome-shell-*' 'gnome-session*'
